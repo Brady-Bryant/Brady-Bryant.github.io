@@ -7,6 +7,10 @@ title: Home
 
 ---
 
+### Self-Assessment and Introduction
+
+---
+
 ### Code Review Videos
 
 #### Code Review - Part 1
