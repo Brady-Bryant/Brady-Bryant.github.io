@@ -1,3 +1,4 @@
 theme: jekyll-theme-minimal
 title: Brady Bryant's ePortfolio
-baseurl: "https://brady-bryant.github.io/"
+url: "https://brady-bryant.github.io/"
+baseurl:""
